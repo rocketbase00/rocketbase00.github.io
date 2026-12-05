@@ -23,12 +23,12 @@
 <body>
 
 <h1>🎫 Rocket eTicket プライバシーポリシー</h1>
-<p class="meta">制定日: 2026年7月21日<br>改定日: 2026年11月20日<br>運営者: 株式会社ロケットベース</p>
+<p class="meta">制定日: 2026年7月21日<br>改定日: 2026年12月5日<br>運営者: 株式会社ロケットベース</p>
 
 <p>本ポリシーは、iOSアプリ「Rocket eTicket」（以下「本アプリ」）における利用者情報の取り扱いについて定めるものです。</p>
 
 <h2>1. 開発者による情報収集</h2>
-<p>本アプリは、利用者のチケットを開発者のサーバーに送信・保存しません。登録されたチケット（画像・PDF・日時・座席・メモ・写真など）は、すべて利用者の端末内、および利用者自身のiCloudアカウント（プライベートデータベース）にのみ保存されます。開発者がこれらのデータにアクセスすることはできません。本アプリが開発者のサーバーと通信するのは、第3条の展覧会・ライブの検索だけです。</p>
+<p>本アプリは、利用者のチケットを開発者のサーバーに送信・保存しません。登録されたチケット（画像・PDF・日時・座席・メモ・写真など）は、すべて利用者の端末内、および利用者自身のiCloudアカウント（プライベートデータベース）にのみ保存されます。開発者がこれらのデータにアクセスすることはできません。本アプリが開発者のサーバーと通信するのは、第3条の展覧会・ライブの検索と、ロック画面・ダイナミックアイランドの表示を終わりの時刻に消すための登録だけです。</p>
 
 <h2>2. AIによるチケット情報の読み取りと、旅程・旅のしおりの作成</h2>
 <p>チケットのタイトル・日時・会場などの読み取り、旅のしおりの文章の作成、振り返りの旅のひとことの作成、「AIと計画する」「AIと予定を足す」による旅程の予定の案の作成、および旅程の「過ごし方を探す」の「AIの案」による空き時間の過ごし方の案の作成は、Appleのオンデバイス AI（Foundation Models）および文字認識（Vision）を用いて端末内で処理されます。この場合、チケット画像やその内容が、開発者または第三者のサーバーへ送信されることはありません。ただし、iOS 27以降の対応機種でのチケットの読み取りと、旅のしおりの文章・振り返りの旅のひとことの作成は、次の段落のとおりです。</p>
@@ -60,11 +60,13 @@
   <li>「URLから追加」や共有で受け取ったWebページの読み込みと、利用者が追加したWebリンクのプレビュー取得（該当Webサイトへのアクセス）</li>
   <li>利用者が外部のAIを選んだ場合の、その会社（Anthropic・OpenAI・Google）のAPIへの送信（第2条）</li>
   <li>旅程の「過ごし方を探す」で展覧会・ライブを探す場合（「展覧会」「ライブ」「AIの案」と、行きたいところの展覧会の会期の確かめ）の、開発者が運営するサーバーへの問い合わせ（下記）</li>
+  <li>当日のロック画面・ダイナミックアイランドの表示（ライブアクティビティ）を終わりの時刻に消すための、開発者が運営するサーバーへの登録（下記）</li>
   <li>サブスクリプションの購入・復元（App Store / StoreKit）。支払いはAppleが処理し、開発者が氏名やカード情報などを受け取ることはありません</li>
 </ul>
 <p>旅程の編集の「過ごし方を探す」で「展覧会」または「ライブ」を選ぶと（「AIの案」で案を出すときと、「行きたいところ」の展覧会がその日に開いているかを確かめるときも同じです）、その日の日付と都道府県（ライブでは、旅程の拠点（その日に泊まる宿や予定の場所）がある都道府県。例：東京都。展覧会では、拠点の近くにある美術館の都道府県で、日本の外では国）を、開発者が運営するサービス art（美術館の展覧会の情報。art-api.108note.com）または Live Info（ライブの情報。api.musicbase.jp）のサーバーに送り、その日に開かれている展覧会・ライブの情報を受け取ります。展覧会を探すときは、美術館の一覧（所在地を含む）も受け取ります。拠点の位置・宿の名前・チケットの内容・端末の位置情報・アカウントや端末の識別子は送りません。都道府県は、拠点の位置からAppleのマップを使って端末で決めます。</p>
-<p>artとLive Infoへの通信は、配信と攻撃への対策のため、Cloudflare, Inc.（米国）のネットワークを通ります。Cloudflareは、通信を届けて守るために、IPアドレスなどの通信の情報を扱います（<a href="https://www.cloudflare.com/privacypolicy/">Cloudflareのプライバシーポリシー</a>）。</p>
-<p>これらのサーバーは、セキュリティの確保、不正な利用への対処、障害の調査のために、通信の日時・IPアドレス・検索の条件（日付と都道府県・国）をログに残すことがあります。ログは、セキュリティの確保と監査に必要な期間保存し、その後削除します。ログを利用者個人と結びつけることはなく、法令に基づく場合を除き、第三者に提供することはありません。</p>
+<p>当日のチケットをロック画面・ダイナミックアイランドに表示すると（ライブアクティビティ）、その表示の識別子、表示に合図を送るための宛先（Appleが発行するプッシュ通知のトークン）、および表示の終わりの時刻を、開発者が運営するサーバー（eticket-push.108note.com）に送ります。サーバーは終わりの時刻に、Appleのプッシュ通知サービス（APNs）を通じて表示を終える合図を送ります。チケットの題名・会場・座席などの内容、端末の位置情報、アカウントや端末の識別子は送りません。送った情報は、合図を送り終えたとき、または表示が終わったとき（遅くとも終わりの時刻の4時間後）に削除します。iOSの設定でライブアクティビティをオフにしたとき、または本アプリの設定で表示しない種類のチケットについては、送りません。</p>
+<p>art・Live Info・eticket-push.108note.comへの通信は、配信と攻撃への対策のため、Cloudflare, Inc.（米国）のネットワークを通ります。Cloudflareは、通信を届けて守るために、IPアドレスなどの通信の情報を扱います（<a href="https://www.cloudflare.com/privacypolicy/">Cloudflareのプライバシーポリシー</a>）。</p>
+<p>これらのサーバーは、セキュリティの確保、不正な利用への対処、障害の調査のために、通信の日時・IPアドレス・検索の条件（日付と都道府県・国）・表示の識別子をログに残すことがあります。ログは、セキュリティの確保と監査に必要な期間保存し、その後削除します。ログを利用者個人と結びつけることはなく、法令に基づく場合を除き、第三者に提供することはありません。</p>
 
 <h2>4. 利用する端末の権限</h2>
 <ul>
@@ -91,12 +93,12 @@
 <hr class="divider">
 
 <h1>Privacy Policy (English)</h1>
-<p class="meta">Effective date: July 21, 2026<br>Last updated: November 20, 2026<br>Operator: ROCKET BASE, CO., LTD.</p>
+<p class="meta">Effective date: July 21, 2026<br>Last updated: December 5, 2026<br>Operator: ROCKET BASE, CO., LTD.</p>
 
 <p>This policy describes how the iOS app "Rocket eTicket" (the "App") handles user information.</p>
 
 <h2>1. Data Collection by the Developer</h2>
-<p>The App never sends your tickets to, or stores them on, a developer server. Your tickets (images, PDFs, dates, seats, memos, photos, etc.) are stored only on your device and in your own iCloud account (private database). The developer cannot access this data. The only communication between the App and developer servers is the exhibition and concert search described in Section 3.</p>
+<p>The App never sends your tickets to, or stores them on, a developer server. Your tickets (images, PDFs, dates, seats, memos, photos, etc.) are stored only on your device and in your own iCloud account (private database). The developer cannot access this data. The only communication between the App and developer servers is the exhibition and concert search described in Section 3 and the registration that removes the Lock Screen and Dynamic Island display at its end time.</p>
 
 <h2>2. AI Ticket Reading, Trip Planning and Itineraries</h2>
 <p>Reading ticket details (title, date, venue, etc.), writing trip itineraries, writing the one-line look back on a trip in Recap, suggesting plans with “Plan with AI” and “Add Plans with AI”, and suggesting ways to spend free time with “AI Ideas” in a trip’s “Find things to do” are performed on your device using Apple's on-device AI (Foundation Models) and text recognition (Vision). In that case, ticket images and their contents are never sent to the developer or any third-party server. However, on supported devices with iOS 27 or later, reading tickets and writing trip itineraries and Recap lines work as described in the next paragraph.</p>
@@ -120,10 +122,11 @@
 <p>API keys are stored only in this device's keychain; they are not included in iCloud or backups and are never sent to the developer. You can change whether an external AI is used at any time in Settings, and choosing "None" sends nothing to an external AI (text read from tickets, trip itineraries and Recap lines are still sent to Apple when Private Cloud Compute, described above, is on).</p>
 
 <h2>3. Network Communication</h2>
-<p>The App communicates externally only for: iCloud sync (Apple / CloudKit); Apple system services such as Calendar, notifications and Maps (showing maps, searching for places, calculating travel time, and finding the countries and regions of the places in Recap); sending to Apple’s Private Cloud Compute to read tickets and write trip itineraries and Recap lines (Section 2; can be turned off in Settings); loading web pages you open with “Add from URL” or share to the App, and fetching previews of web links you add; sending to the API of an external AI company (Anthropic, OpenAI or Google) when you choose one (Section 2); searching for exhibitions and concerts on developer-operated servers in a trip’s “Find things to do” (below); and subscription purchases via the App Store (payment is processed by Apple, and the developer never receives your name or payment details).</p>
+<p>The App communicates externally only for: iCloud sync (Apple / CloudKit); Apple system services such as Calendar, notifications and Maps (showing maps, searching for places, calculating travel time, and finding the countries and regions of the places in Recap); sending to Apple’s Private Cloud Compute to read tickets and write trip itineraries and Recap lines (Section 2; can be turned off in Settings); loading web pages you open with “Add from URL” or share to the App, and fetching previews of web links you add; sending to the API of an external AI company (Anthropic, OpenAI or Google) when you choose one (Section 2); searching for exhibitions and concerts on developer-operated servers in a trip’s “Find things to do” (below); registering with a developer-operated server so that the Lock Screen and Dynamic Island display (Live Activity) is removed at its end time (below); and subscription purchases via the App Store (payment is processed by Apple, and the developer never receives your name or payment details).</p>
 <p>When you choose “Exhibitions” or “Concerts” in “Find things to do” while editing a trip (and likewise when you ask for “AI Ideas”, or when the App checks whether an exhibition in “Places to Go” is open that day), the App sends the date and a prefecture (for concerts, the prefecture where the trip’s base for that day is, meaning the place you stay or your plans that day, for example Tokyo; for exhibitions, the prefectures of museums near the base, or the country outside Japan) to the servers of art (museum exhibition information, art-api.108note.com) or Live Info (concert information, api.musicbase.jp), services operated by the developer, and receives the exhibitions or concerts on that day. When searching for exhibitions, the App also receives the list of museums, including their locations. The location of the base, the name of where you stay, the contents of your tickets, your device’s location, and account or device identifiers are not sent. The prefecture is determined on your device from the base’s location using Apple Maps.</p>
-<p>Communication with art and Live Info passes through the network of Cloudflare, Inc. (United States) for content delivery and protection against attacks. Cloudflare handles connection information such as IP addresses to deliver and protect the traffic (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>).</p>
-<p>These servers may log the time of access, IP address and search conditions (date and prefecture or country) to keep the service secure, deal with abuse, and investigate problems. Logs are kept for as long as needed for security and auditing, and then deleted. Logs are never linked to individual users and are not provided to third parties except as required by law.</p>
+<p>When the App shows the day’s ticket on the Lock Screen and in the Dynamic Island (a Live Activity), it sends the display’s identifier, the address used to send it signals (a push notification token issued by Apple), and the display’s end time to a developer-operated server (eticket-push.108note.com). At the end time, the server sends a signal through Apple Push Notification service (APNs) to end the display. The contents of your tickets (such as the title, venue and seat), your device’s location, and account or device identifiers are not sent. The information is deleted once the signal has been sent or the display has ended (at the latest four hours after the end time). Nothing is sent when Live Activities are turned off in iOS Settings, or for ticket types you choose not to show in the App’s settings.</p>
+<p>Communication with art, Live Info and eticket-push.108note.com passes through the network of Cloudflare, Inc. (United States) for content delivery and protection against attacks. Cloudflare handles connection information such as IP addresses to deliver and protect the traffic (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>).</p>
+<p>These servers may log the time of access, IP address, search conditions (date and prefecture or country) and display identifiers to keep the service secure, deal with abuse, and investigate problems. Logs are kept for as long as needed for security and auditing, and then deleted. Logs are never linked to individual users and are not provided to third parties except as required by law.</p>
 
 <h2>4. Device Permissions</h2>
 <p>Camera (scanning paper tickets), Photos (importing ticket images, saving barcode images), Calendar (syncing ticket events), Location while using the app (calculating travel time to the venue), and Notifications (reminders). Each is used only for the corresponding feature, and none of this data leaves your device.</p>
